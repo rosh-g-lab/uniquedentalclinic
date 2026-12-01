@@ -5,7 +5,7 @@
 > **Direct Telephone:** +977 984-1930218  
 > **Google Profile & Verified Photos:** [https://share.google/mpAWVbc2GbFUa1Oz5](https://share.google/mpAWVbc2GbFUa1Oz5)  
 > **Dr. Barun Giri Official TikTok:** [@dr.barungiri_1](https://www.tiktok.com/@dr.barungiri_1?_r=1&_t=ZS-9AR2L7M4TKe)  
-> **Hours:** Monday – Sunday (All 7 Days): 9:00 AM – 8:00 PM  
+> **Hours:** Sun – Sat (All 7 Days): 8:00 AM – 7:00 PM  
 
 ---
 

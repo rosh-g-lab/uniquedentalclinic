@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 /**
  * Checks current time and updates Open/Closed badge
- * Hours: Monday - Sunday: 9:00 AM - 8:00 PM (20:00)
+ * Hours: Sun – Sat: 8:00 AM – 7:00 PM (19:00)
  */
 function initClinicStatus() {
   const statusBadge = document.getElementById('clinic-status-badge');
@@ -44,15 +44,15 @@ function initClinicStatus() {
   const currentMinute = now.getMinutes();
   const totalMinutes = currentHour * 60 + currentMinute;
 
-  const openMinutes = 9 * 60; // 9:00 AM
-  const closeMinutes = 20 * 60; // 8:00 PM
+  const openMinutes = 8 * 60; // 8:00 AM
+  const closeMinutes = 19 * 60; // 7:00 PM
 
   if (totalMinutes >= openMinutes && totalMinutes < closeMinutes) {
     statusBadge.className = 'status-badge open';
-    statusText.textContent = 'Open Today until 8:00 PM';
+    statusText.textContent = 'Open Today until 7:00 PM';
   } else {
     statusBadge.className = 'status-badge closed';
-    statusText.textContent = 'Opens Tomorrow at 9:00 AM';
+    statusText.textContent = totalMinutes < openMinutes ? 'Opens Today at 8:00 AM' : 'Opens Tomorrow at 8:00 AM';
     const pulse = statusBadge.querySelector('.status-pulse');
     if (pulse) pulse.style.background = '#f59e0b';
   }
